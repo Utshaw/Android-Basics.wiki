@@ -23,6 +23,6 @@ For windows: <br>
 [Check the updated code here](https://developers.google.com/maps/documentation/android-api/config#specify_requirement_for_opengl_es_version_2)<br>
 6. [Add API Key to your manifest file](https://developers.google.com/maps/documentation/android-api/signup#add_the_api_key_to_your_application) <br>
 7. [Set location permission](https://stackoverflow.com/questions/6656258/access-fine-location-androidmanifest-permissions-not-being-granted)<br>
-8. [MainActivity.java](app/src/main/java/io/github/utshaw/maps_api/MainActivity.java) <br>
-9. [activity_main.xml](app/src/main/res/layout/activity_main.xml)<br>
+8. [MainActivity.java](https://github.com/Utshaw/Android-Basics/blob/master/Maps_API/app/src/main/java/io/github/utshaw/maps_api/MainActivity.java) <br>
+9. [activity_main.xml](https://github.com/Utshaw/Android-Basics/blob/master/Maps_API/app/src/main/res/layout/activity_main.xml)<br>
 10. Launch the app. Make sure to give location permission. 
