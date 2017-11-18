@@ -27,3 +27,6 @@ For windows: <br>
 9. [MainActivity.java](https://github.com/Utshaw/Android-Basics/blob/master/Maps_API/app/src/main/java/io/github/utshaw/maps_api/MainActivity.java) <br>
 10. [activity_main.xml](https://github.com/Utshaw/Android-Basics/blob/master/Maps_API/app/src/main/res/layout/activity_main.xml)<br>
 11. Launch the app. Make sure to give location permission. 
+## Firebase
+1. Follow this tutorial: [Udacity](https://classroom.udacity.com/courses/ud0352/lessons/daa58d76-0146-4c52-b5d8-45e32a3dfb08/concepts/30f87781-896d-4ba4-8e5a-6ac95dbde072) <br>
+2. If you face problem with keystore follow process told in the Maps Section in this wiki page.
